@@ -1,0 +1,1824 @@
+{
+  "n": 1731,
+  "n_splits": 25,
+  "model": "multinomial_logistic",
+  "endpoint": "four_class_hospice_plus_expired",
+  "fold_metrics": [
+    {
+      "split": 1,
+      "omitted_indicator": "none",
+      "qwk": 0.4833110814419226,
+      "macro_f1": 0.41761576120214866,
+      "ordinal_mae": 0.6484149855907781
+    },
+    {
+      "split": 1,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.4833110814419226,
+      "macro_f1": 0.41761576120214866,
+      "ordinal_mae": 0.6484149855907781
+    },
+    {
+      "split": 1,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.4833110814419226,
+      "macro_f1": 0.41761576120214866,
+      "ordinal_mae": 0.6484149855907781
+    },
+    {
+      "split": 1,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.4886515353805073,
+      "macro_f1": 0.42007027175580325,
+      "ordinal_mae": 0.6426512968299711
+    },
+    {
+      "split": 1,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.48871181938911024,
+      "macro_f1": 0.4294153573664361,
+      "ordinal_mae": 0.6426512968299711
+    },
+    {
+      "split": 1,
+      "omitted_indicator": "LDL",
+      "qwk": 0.48202396804260983,
+      "macro_f1": 0.41281464373819854,
+      "ordinal_mae": 0.654178674351585
+    },
+    {
+      "split": 1,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.49127516778523495,
+      "macro_f1": 0.4064585171587978,
+      "ordinal_mae": 0.6484149855907781
+    },
+    {
+      "split": 1,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.49470899470899465,
+      "macro_f1": 0.42322416094584286,
+      "ordinal_mae": 0.6455331412103746
+    },
+    {
+      "split": 1,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.490066225165563,
+      "macro_f1": 0.43618252484630815,
+      "ordinal_mae": 0.6426512968299711
+    },
+    {
+      "split": 1,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.4438573315719947,
+      "macro_f1": 0.40941802286602125,
+      "ordinal_mae": 0.6829971181556196
+    },
+    {
+      "split": 2,
+      "omitted_indicator": "none",
+      "qwk": 0.4438573315719947,
+      "macro_f1": 0.3830338654577885,
+      "ordinal_mae": 0.6965317919075145
+    },
+    {
+      "split": 2,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.4438573315719947,
+      "macro_f1": 0.3830338654577885,
+      "ordinal_mae": 0.6965317919075145
+    },
+    {
+      "split": 2,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.4438573315719947,
+      "macro_f1": 0.3830338654577885,
+      "ordinal_mae": 0.6965317919075145
+    },
+    {
+      "split": 2,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.4297082228116712,
+      "macro_f1": 0.36797291086715517,
+      "ordinal_mae": 0.7109826589595376
+    },
+    {
+      "split": 2,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.4438573315719947,
+      "macro_f1": 0.3830338654577885,
+      "ordinal_mae": 0.6965317919075145
+    },
+    {
+      "split": 2,
+      "omitted_indicator": "LDL",
+      "qwk": 0.45000000000000007,
+      "macro_f1": 0.4005626576367858,
+      "ordinal_mae": 0.6936416184971098
+    },
+    {
+      "split": 2,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.42934782608695654,
+      "macro_f1": 0.3274445246382224,
+      "ordinal_mae": 0.7109826589595376
+    },
+    {
+      "split": 2,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.4353562005277044,
+      "macro_f1": 0.3803790594885803,
+      "ordinal_mae": 0.7052023121387283
+    },
+    {
+      "split": 2,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.4474034620505992,
+      "macro_f1": 0.37379274515078703,
+      "ordinal_mae": 0.6965317919075145
+    },
+    {
+      "split": 2,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.4462151394422311,
+      "macro_f1": 0.407357038784017,
+      "ordinal_mae": 0.684971098265896
+    },
+    {
+      "split": 3,
+      "omitted_indicator": "none",
+      "qwk": 0.5116308410478008,
+      "macro_f1": 0.41191451093972364,
+      "ordinal_mae": 0.6358381502890174
+    },
+    {
+      "split": 3,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.495260925105269,
+      "macro_f1": 0.41055581528754975,
+      "ordinal_mae": 0.6473988439306358
+    },
+    {
+      "split": 3,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.495260925105269,
+      "macro_f1": 0.41055581528754975,
+      "ordinal_mae": 0.6473988439306358
+    },
+    {
+      "split": 3,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.5007018152569906,
+      "macro_f1": 0.4120072626928591,
+      "ordinal_mae": 0.6416184971098265
+    },
+    {
+      "split": 3,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.5020760592620553,
+      "macro_f1": 0.40395263122051933,
+      "ordinal_mae": 0.6473988439306358
+    },
+    {
+      "split": 3,
+      "omitted_indicator": "LDL",
+      "qwk": 0.46645473524387937,
+      "macro_f1": 0.38374464584595464,
+      "ordinal_mae": 0.6820809248554913
+    },
+    {
+      "split": 3,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.5204068009581027,
+      "macro_f1": 0.41142626420170575,
+      "ordinal_mae": 0.6271676300578035
+    },
+    {
+      "split": 3,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.5122857165293735,
+      "macro_f1": 0.40900827896898073,
+      "ordinal_mae": 0.638728323699422
+    },
+    {
+      "split": 3,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.4817028218279925,
+      "macro_f1": 0.40661036036036036,
+      "ordinal_mae": 0.6589595375722543
+    },
+    {
+      "split": 3,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.5195115517696163,
+      "macro_f1": 0.3992993364789824,
+      "ordinal_mae": 0.6416184971098265
+    },
+    {
+      "split": 4,
+      "omitted_indicator": "none",
+      "qwk": 0.556485162954207,
+      "macro_f1": 0.45506314874318166,
+      "ordinal_mae": 0.5895953757225434
+    },
+    {
+      "split": 4,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.556485162954207,
+      "macro_f1": 0.45506314874318166,
+      "ordinal_mae": 0.5895953757225434
+    },
+    {
+      "split": 4,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.556485162954207,
+      "macro_f1": 0.45506314874318166,
+      "ordinal_mae": 0.5895953757225434
+    },
+    {
+      "split": 4,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.5557403815933708,
+      "macro_f1": 0.4595281770989318,
+      "ordinal_mae": 0.5924855491329479
+    },
+    {
+      "split": 4,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.5613840403806882,
+      "macro_f1": 0.45958127436067076,
+      "ordinal_mae": 0.5867052023121387
+    },
+    {
+      "split": 4,
+      "omitted_indicator": "LDL",
+      "qwk": 0.5427195314607174,
+      "macro_f1": 0.44193049017325653,
+      "ordinal_mae": 0.6040462427745664
+    },
+    {
+      "split": 4,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.5585729256846039,
+      "macro_f1": 0.45985650318900506,
+      "ordinal_mae": 0.5953757225433526
+    },
+    {
+      "split": 4,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.5504633568652701,
+      "macro_f1": 0.4499165921642034,
+      "ordinal_mae": 0.5982658959537572
+    },
+    {
+      "split": 4,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.5366784669847622,
+      "macro_f1": 0.4278133348709373,
+      "ordinal_mae": 0.6127167630057804
+    },
+    {
+      "split": 4,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.5381289524874584,
+      "macro_f1": 0.43768257473482686,
+      "ordinal_mae": 0.5982658959537572
+    },
+    {
+      "split": 5,
+      "omitted_indicator": "none",
+      "qwk": 0.46168754968391557,
+      "macro_f1": 0.4336405558440274,
+      "ordinal_mae": 0.6907514450867052
+    },
+    {
+      "split": 5,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.46168754968391557,
+      "macro_f1": 0.4336405558440274,
+      "ordinal_mae": 0.6907514450867052
+    },
+    {
+      "split": 5,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.46168754968391557,
+      "macro_f1": 0.4336405558440274,
+      "ordinal_mae": 0.6907514450867052
+    },
+    {
+      "split": 5,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.4534859822332513,
+      "macro_f1": 0.4334633224310892,
+      "ordinal_mae": 0.6965317919075145
+    },
+    {
+      "split": 5,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.45586789856496956,
+      "macro_f1": 0.42571232684814947,
+      "ordinal_mae": 0.6994219653179191
+    },
+    {
+      "split": 5,
+      "omitted_indicator": "LDL",
+      "qwk": 0.4492274729917316,
+      "macro_f1": 0.40732066289647906,
+      "ordinal_mae": 0.7109826589595376
+    },
+    {
+      "split": 5,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.47913068728889974,
+      "macro_f1": 0.43561474377243303,
+      "ordinal_mae": 0.6705202312138728
+    },
+    {
+      "split": 5,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.47182610681792225,
+      "macro_f1": 0.4303828906303776,
+      "ordinal_mae": 0.6791907514450867
+    },
+    {
+      "split": 5,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.4602409455633071,
+      "macro_f1": 0.4242567628920985,
+      "ordinal_mae": 0.6907514450867052
+    },
+    {
+      "split": 5,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.46406863936881904,
+      "macro_f1": 0.4151407520916735,
+      "ordinal_mae": 0.6791907514450867
+    },
+    {
+      "split": 6,
+      "omitted_indicator": "none",
+      "qwk": 0.45646437994722955,
+      "macro_f1": 0.4275912007700377,
+      "ordinal_mae": 0.6974063400576369
+    },
+    {
+      "split": 6,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.45646437994722955,
+      "macro_f1": 0.4275912007700377,
+      "ordinal_mae": 0.6974063400576369
+    },
+    {
+      "split": 6,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.45646437994722955,
+      "macro_f1": 0.4275912007700377,
+      "ordinal_mae": 0.6974063400576369
+    },
+    {
+      "split": 6,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.4511873350923483,
+      "macro_f1": 0.4250017528847133,
+      "ordinal_mae": 0.7031700288184438
+    },
+    {
+      "split": 6,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.4599211563731932,
+      "macro_f1": 0.43491654271965086,
+      "ordinal_mae": 0.6945244956772334
+    },
+    {
+      "split": 6,
+      "omitted_indicator": "LDL",
+      "qwk": 0.46376811594202894,
+      "macro_f1": 0.46799826122583577,
+      "ordinal_mae": 0.6829971181556196
+    },
+    {
+      "split": 6,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.47593582887700536,
+      "macro_f1": 0.43038443697745193,
+      "ordinal_mae": 0.6743515850144092
+    },
+    {
+      "split": 6,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.4670184696569921,
+      "macro_f1": 0.4303957213934359,
+      "ordinal_mae": 0.6858789625360231
+    },
+    {
+      "split": 6,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.453473132372215,
+      "macro_f1": 0.4464985994397759,
+      "ordinal_mae": 0.6945244956772334
+    },
+    {
+      "split": 6,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.43817204301075274,
+      "macro_f1": 0.4194976522862606,
+      "ordinal_mae": 0.7031700288184438
+    },
+    {
+      "split": 7,
+      "omitted_indicator": "none",
+      "qwk": 0.4473684210526315,
+      "macro_f1": 0.4110863818773459,
+      "ordinal_mae": 0.6936416184971098
+    },
+    {
+      "split": 7,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.4473684210526315,
+      "macro_f1": 0.4110863818773459,
+      "ordinal_mae": 0.6936416184971098
+    },
+    {
+      "split": 7,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.4473684210526315,
+      "macro_f1": 0.4110863818773459,
+      "ordinal_mae": 0.6936416184971098
+    },
+    {
+      "split": 7,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.44736842105263164,
+      "macro_f1": 0.41201097692677024,
+      "ordinal_mae": 0.6936416184971098
+    },
+    {
+      "split": 7,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.445910290237467,
+      "macro_f1": 0.4166865002017549,
+      "ordinal_mae": 0.6936416184971098
+    },
+    {
+      "split": 7,
+      "omitted_indicator": "LDL",
+      "qwk": 0.4438573315719947,
+      "macro_f1": 0.40584089324365547,
+      "ordinal_mae": 0.6965317919075145
+    },
+    {
+      "split": 7,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.4656084656084656,
+      "macro_f1": 0.41923680331413393,
+      "ordinal_mae": 0.6763005780346821
+    },
+    {
+      "split": 7,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.4473684210526315,
+      "macro_f1": 0.41115877829468694,
+      "ordinal_mae": 0.6936416184971098
+    },
+    {
+      "split": 7,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.4482306684141546,
+      "macro_f1": 0.39529636033160437,
+      "ordinal_mae": 0.7023121387283237
+    },
+    {
+      "split": 7,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.46825396825396826,
+      "macro_f1": 0.4255659146963495,
+      "ordinal_mae": 0.6705202312138728
+    },
+    {
+      "split": 8,
+      "omitted_indicator": "none",
+      "qwk": 0.44847939649322166,
+      "macro_f1": 0.34967909462298646,
+      "ordinal_mae": 0.6878612716763006
+    },
+    {
+      "split": 8,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.44847939649322166,
+      "macro_f1": 0.34967909462298646,
+      "ordinal_mae": 0.6878612716763006
+    },
+    {
+      "split": 8,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.44847939649322166,
+      "macro_f1": 0.34967909462298646,
+      "ordinal_mae": 0.6878612716763006
+    },
+    {
+      "split": 8,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.46173499376944604,
+      "macro_f1": 0.3686503953993999,
+      "ordinal_mae": 0.6734104046242775
+    },
+    {
+      "split": 8,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.455182782085773,
+      "macro_f1": 0.35275050868293506,
+      "ordinal_mae": 0.6820809248554913
+    },
+    {
+      "split": 8,
+      "omitted_indicator": "LDL",
+      "qwk": 0.44937776504662796,
+      "macro_f1": 0.3661809737150373,
+      "ordinal_mae": 0.6705202312138728
+    },
+    {
+      "split": 8,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.4445276584895589,
+      "macro_f1": 0.32809180069212174,
+      "ordinal_mae": 0.6907514450867052
+    },
+    {
+      "split": 8,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.4715759820213339,
+      "macro_f1": 0.358350125094176,
+      "ordinal_mae": 0.6647398843930635
+    },
+    {
+      "split": 8,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.4481790049988098,
+      "macro_f1": 0.3444386761520577,
+      "ordinal_mae": 0.6820809248554913
+    },
+    {
+      "split": 8,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.46356166970975254,
+      "macro_f1": 0.3559814838290119,
+      "ordinal_mae": 0.6705202312138728
+    },
+    {
+      "split": 9,
+      "omitted_indicator": "none",
+      "qwk": 0.5021850860185271,
+      "macro_f1": 0.4029608789117545,
+      "ordinal_mae": 0.653179190751445
+    },
+    {
+      "split": 9,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.5021850860185271,
+      "macro_f1": 0.4029608789117545,
+      "ordinal_mae": 0.653179190751445
+    },
+    {
+      "split": 9,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.5021850860185271,
+      "macro_f1": 0.4029608789117545,
+      "ordinal_mae": 0.653179190751445
+    },
+    {
+      "split": 9,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.5162050768460383,
+      "macro_f1": 0.4031056992600746,
+      "ordinal_mae": 0.6445086705202312
+    },
+    {
+      "split": 9,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.5074941524067462,
+      "macro_f1": 0.40444705042699836,
+      "ordinal_mae": 0.6473988439306358
+    },
+    {
+      "split": 9,
+      "omitted_indicator": "LDL",
+      "qwk": 0.5168716152623702,
+      "macro_f1": 0.40599704264987974,
+      "ordinal_mae": 0.6416184971098265
+    },
+    {
+      "split": 9,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.49214205491654084,
+      "macro_f1": 0.4249729987953309,
+      "ordinal_mae": 0.6502890173410405
+    },
+    {
+      "split": 9,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.49885126361002896,
+      "macro_f1": 0.397873025065166,
+      "ordinal_mae": 0.661849710982659
+    },
+    {
+      "split": 9,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.495517874500486,
+      "macro_f1": 0.40878377301029234,
+      "ordinal_mae": 0.653179190751445
+    },
+    {
+      "split": 9,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.5068725750067227,
+      "macro_f1": 0.3993454486017415,
+      "ordinal_mae": 0.6502890173410405
+    },
+    {
+      "split": 10,
+      "omitted_indicator": "none",
+      "qwk": 0.4913453153577243,
+      "macro_f1": 0.4338989918271625,
+      "ordinal_mae": 0.661849710982659
+    },
+    {
+      "split": 10,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.4913453153577243,
+      "macro_f1": 0.4338989918271625,
+      "ordinal_mae": 0.661849710982659
+    },
+    {
+      "split": 10,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.4913453153577243,
+      "macro_f1": 0.4338989918271625,
+      "ordinal_mae": 0.661849710982659
+    },
+    {
+      "split": 10,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.4859733744935365,
+      "macro_f1": 0.4313774536782242,
+      "ordinal_mae": 0.6676300578034682
+    },
+    {
+      "split": 10,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.48402899043439296,
+      "macro_f1": 0.4312165032797868,
+      "ordinal_mae": 0.6705202312138728
+    },
+    {
+      "split": 10,
+      "omitted_indicator": "LDL",
+      "qwk": 0.4961421164989326,
+      "macro_f1": 0.43078181129039794,
+      "ordinal_mae": 0.6589595375722543
+    },
+    {
+      "split": 10,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.48670241535442205,
+      "macro_f1": 0.43308005312804626,
+      "ordinal_mae": 0.6705202312138728
+    },
+    {
+      "split": 10,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.469790430079995,
+      "macro_f1": 0.42237551913527227,
+      "ordinal_mae": 0.6791907514450867
+    },
+    {
+      "split": 10,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.4913453153577243,
+      "macro_f1": 0.4338989918271625,
+      "ordinal_mae": 0.661849710982659
+    },
+    {
+      "split": 10,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.4643794496220276,
+      "macro_f1": 0.43594941257342834,
+      "ordinal_mae": 0.6705202312138728
+    },
+    {
+      "split": 11,
+      "omitted_indicator": "none",
+      "qwk": 0.43110504774897684,
+      "macro_f1": 0.39805369859270134,
+      "ordinal_mae": 0.6945244956772334
+    },
+    {
+      "split": 11,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.43110504774897684,
+      "macro_f1": 0.39805369859270134,
+      "ordinal_mae": 0.6945244956772334
+    },
+    {
+      "split": 11,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.43110504774897684,
+      "macro_f1": 0.39805369859270134,
+      "ordinal_mae": 0.6945244956772334
+    },
+    {
+      "split": 11,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.42489851150202973,
+      "macro_f1": 0.4049436234298349,
+      "ordinal_mae": 0.7002881844380403
+    },
+    {
+      "split": 11,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.43110504774897684,
+      "macro_f1": 0.39805369859270134,
+      "ordinal_mae": 0.6945244956772334
+    },
+    {
+      "split": 11,
+      "omitted_indicator": "LDL",
+      "qwk": 0.411522633744856,
+      "macro_f1": 0.3971800269464356,
+      "ordinal_mae": 0.7060518731988472
+    },
+    {
+      "split": 11,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.42934782608695654,
+      "macro_f1": 0.3930559965605711,
+      "ordinal_mae": 0.6974063400576369
+    },
+    {
+      "split": 11,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.4276048714479026,
+      "macro_f1": 0.3789660420095202,
+      "ordinal_mae": 0.7060518731988472
+    },
+    {
+      "split": 11,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.4405405405405406,
+      "macro_f1": 0.4002406048816761,
+      "ordinal_mae": 0.69164265129683
+    },
+    {
+      "split": 11,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.4354838709677419,
+      "macro_f1": 0.3653875445869083,
+      "ordinal_mae": 0.7146974063400576
+    },
+    {
+      "split": 12,
+      "omitted_indicator": "none",
+      "qwk": 0.4821917808219178,
+      "macro_f1": 0.40002960793406184,
+      "ordinal_mae": 0.6763005780346821
+    },
+    {
+      "split": 12,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.4821917808219178,
+      "macro_f1": 0.40002960793406184,
+      "ordinal_mae": 0.6763005780346821
+    },
+    {
+      "split": 12,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.4821917808219178,
+      "macro_f1": 0.40002960793406184,
+      "ordinal_mae": 0.6763005780346821
+    },
+    {
+      "split": 12,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.4828532235939643,
+      "macro_f1": 0.4062545921326358,
+      "ordinal_mae": 0.6734104046242775
+    },
+    {
+      "split": 12,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.4870041039671683,
+      "macro_f1": 0.4093370869815372,
+      "ordinal_mae": 0.6676300578034682
+    },
+    {
+      "split": 12,
+      "omitted_indicator": "LDL",
+      "qwk": 0.4828532235939643,
+      "macro_f1": 0.40543403611637807,
+      "ordinal_mae": 0.6734104046242775
+    },
+    {
+      "split": 12,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.4730290456431535,
+      "macro_f1": 0.38457010917228024,
+      "ordinal_mae": 0.6734104046242775
+    },
+    {
+      "split": 12,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.46849315068493147,
+      "macro_f1": 0.4011519509843121,
+      "ordinal_mae": 0.6878612716763006
+    },
+    {
+      "split": 12,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.47434119278779474,
+      "macro_f1": 0.38416611984903787,
+      "ordinal_mae": 0.6791907514450867
+    },
+    {
+      "split": 12,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.45569620253164556,
+      "macro_f1": 0.3635053331876269,
+      "ordinal_mae": 0.6907514450867052
+    },
+    {
+      "split": 13,
+      "omitted_indicator": "none",
+      "qwk": 0.531740493954009,
+      "macro_f1": 0.428332484219122,
+      "ordinal_mae": 0.615606936416185
+    },
+    {
+      "split": 13,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.531740493954009,
+      "macro_f1": 0.428332484219122,
+      "ordinal_mae": 0.615606936416185
+    },
+    {
+      "split": 13,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.531740493954009,
+      "macro_f1": 0.428332484219122,
+      "ordinal_mae": 0.615606936416185
+    },
+    {
+      "split": 13,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.5264199121253249,
+      "macro_f1": 0.42588016044197224,
+      "ordinal_mae": 0.6213872832369942
+    },
+    {
+      "split": 13,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.531740493954009,
+      "macro_f1": 0.428332484219122,
+      "ordinal_mae": 0.615606936416185
+    },
+    {
+      "split": 13,
+      "omitted_indicator": "LDL",
+      "qwk": 0.516368524770474,
+      "macro_f1": 0.416742669344415,
+      "ordinal_mae": 0.6358381502890174
+    },
+    {
+      "split": 13,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.5290874655911422,
+      "macro_f1": 0.4161540184781705,
+      "ordinal_mae": 0.6213872832369942
+    },
+    {
+      "split": 13,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.5423806785508913,
+      "macro_f1": 0.4279465936637633,
+      "ordinal_mae": 0.6098265895953757
+    },
+    {
+      "split": 13,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.5152486222057093,
+      "macro_f1": 0.41881603867623607,
+      "ordinal_mae": 0.630057803468208
+    },
+    {
+      "split": 13,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.5466374135356675,
+      "macro_f1": 0.4325038570419672,
+      "ordinal_mae": 0.6127167630057804
+    },
+    {
+      "split": 14,
+      "omitted_indicator": "none",
+      "qwk": 0.5235018199557206,
+      "macro_f1": 0.41940941635277396,
+      "ordinal_mae": 0.638728323699422
+    },
+    {
+      "split": 14,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.5235018199557206,
+      "macro_f1": 0.41940941635277396,
+      "ordinal_mae": 0.638728323699422
+    },
+    {
+      "split": 14,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.5235018199557206,
+      "macro_f1": 0.41940941635277396,
+      "ordinal_mae": 0.638728323699422
+    },
+    {
+      "split": 14,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.526775381378222,
+      "macro_f1": 0.41943418680615185,
+      "ordinal_mae": 0.6358381502890174
+    },
+    {
+      "split": 14,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.5196433274389556,
+      "macro_f1": 0.40459542306900675,
+      "ordinal_mae": 0.6445086705202312
+    },
+    {
+      "split": 14,
+      "omitted_indicator": "LDL",
+      "qwk": 0.5296699624853816,
+      "macro_f1": 0.42165751747045027,
+      "ordinal_mae": 0.630057803468208
+    },
+    {
+      "split": 14,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.5419102725619922,
+      "macro_f1": 0.4647823794671101,
+      "ordinal_mae": 0.6040462427745664
+    },
+    {
+      "split": 14,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.5234875151042098,
+      "macro_f1": 0.4194772264877564,
+      "ordinal_mae": 0.638728323699422
+    },
+    {
+      "split": 14,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.5203278984961273,
+      "macro_f1": 0.4108678232998885,
+      "ordinal_mae": 0.6416184971098265
+    },
+    {
+      "split": 14,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.49068757446481415,
+      "macro_f1": 0.3681932160175101,
+      "ordinal_mae": 0.6560693641618497
+    },
+    {
+      "split": 15,
+      "omitted_indicator": "none",
+      "qwk": 0.45924310807514035,
+      "macro_f1": 0.41606496456133113,
+      "ordinal_mae": 0.6820809248554913
+    },
+    {
+      "split": 15,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.45924310807514035,
+      "macro_f1": 0.41606496456133113,
+      "ordinal_mae": 0.6820809248554913
+    },
+    {
+      "split": 15,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.45924310807514035,
+      "macro_f1": 0.41606496456133113,
+      "ordinal_mae": 0.6820809248554913
+    },
+    {
+      "split": 15,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.45602040427880774,
+      "macro_f1": 0.41578789826922724,
+      "ordinal_mae": 0.684971098265896
+    },
+    {
+      "split": 15,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.45448368009162055,
+      "macro_f1": 0.41196421462378907,
+      "ordinal_mae": 0.684971098265896
+    },
+    {
+      "split": 15,
+      "omitted_indicator": "LDL",
+      "qwk": 0.4823632418439987,
+      "macro_f1": 0.4406542375663402,
+      "ordinal_mae": 0.6560693641618497
+    },
+    {
+      "split": 15,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.4509766793658969,
+      "macro_f1": 0.4065743589160379,
+      "ordinal_mae": 0.6907514450867052
+    },
+    {
+      "split": 15,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.46670049761794763,
+      "macro_f1": 0.4235351973054477,
+      "ordinal_mae": 0.6791907514450867
+    },
+    {
+      "split": 15,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.4641123321493218,
+      "macro_f1": 0.4106092711134728,
+      "ordinal_mae": 0.684971098265896
+    },
+    {
+      "split": 15,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.45238932640110097,
+      "macro_f1": 0.4099201319856002,
+      "ordinal_mae": 0.6878612716763006
+    },
+    {
+      "split": 16,
+      "omitted_indicator": "none",
+      "qwk": 0.49154746423927176,
+      "macro_f1": 0.40658436656479713,
+      "ordinal_mae": 0.6829971181556196
+    },
+    {
+      "split": 16,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.49154746423927176,
+      "macro_f1": 0.40658436656479713,
+      "ordinal_mae": 0.6829971181556196
+    },
+    {
+      "split": 16,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.49154746423927176,
+      "macro_f1": 0.40658436656479713,
+      "ordinal_mae": 0.6829971181556196
+    },
+    {
+      "split": 16,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.47968545216251635,
+      "macro_f1": 0.40987452141013836,
+      "ordinal_mae": 0.6887608069164265
+    },
+    {
+      "split": 16,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.5013054830287207,
+      "macro_f1": 0.41346994171074625,
+      "ordinal_mae": 0.6685878962536023
+    },
+    {
+      "split": 16,
+      "omitted_indicator": "LDL",
+      "qwk": 0.5,
+      "macro_f1": 0.41182829810183547,
+      "ordinal_mae": 0.6685878962536023
+    },
+    {
+      "split": 16,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.48230668414154654,
+      "macro_f1": 0.40369091318163464,
+      "ordinal_mae": 0.6829971181556196
+    },
+    {
+      "split": 16,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.48831168831168836,
+      "macro_f1": 0.4103642667505065,
+      "ordinal_mae": 0.6801152737752162
+    },
+    {
+      "split": 16,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.4967490247074122,
+      "macro_f1": 0.40895257940712487,
+      "ordinal_mae": 0.6772334293948127
+    },
+    {
+      "split": 16,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.4914134742404227,
+      "macro_f1": 0.42126608501767515,
+      "ordinal_mae": 0.6714697406340058
+    },
+    {
+      "split": 17,
+      "omitted_indicator": "none",
+      "qwk": 0.4545454545454546,
+      "macro_f1": 0.4240599493385871,
+      "ordinal_mae": 0.6705202312138728
+    },
+    {
+      "split": 17,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.4545454545454546,
+      "macro_f1": 0.4240599493385871,
+      "ordinal_mae": 0.6705202312138728
+    },
+    {
+      "split": 17,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.4545454545454546,
+      "macro_f1": 0.4240599493385871,
+      "ordinal_mae": 0.6705202312138728
+    },
+    {
+      "split": 17,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.4545454545454546,
+      "macro_f1": 0.4191743806753063,
+      "ordinal_mae": 0.6763005780346821
+    },
+    {
+      "split": 17,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.4621733149931224,
+      "macro_f1": 0.422746280257606,
+      "ordinal_mae": 0.6676300578034682
+    },
+    {
+      "split": 17,
+      "omitted_indicator": "LDL",
+      "qwk": 0.430939226519337,
+      "macro_f1": 0.4093530897328366,
+      "ordinal_mae": 0.6878612716763006
+    },
+    {
+      "split": 17,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.49247606019151846,
+      "macro_f1": 0.43765050300089237,
+      "ordinal_mae": 0.638728323699422
+    },
+    {
+      "split": 17,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.45541838134430734,
+      "macro_f1": 0.42035418441292294,
+      "ordinal_mae": 0.6734104046242775
+    },
+    {
+      "split": 17,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.42090784044016505,
+      "macro_f1": 0.40705472430689316,
+      "ordinal_mae": 0.6965317919075145
+    },
+    {
+      "split": 17,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.4456671251719395,
+      "macro_f1": 0.39867354352088646,
+      "ordinal_mae": 0.6734104046242775
+    },
+    {
+      "split": 18,
+      "omitted_indicator": "none",
+      "qwk": 0.4895676911583825,
+      "macro_f1": 0.4025847431667206,
+      "ordinal_mae": 0.684971098265896
+    },
+    {
+      "split": 18,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.4895676911583825,
+      "macro_f1": 0.4025847431667206,
+      "ordinal_mae": 0.684971098265896
+    },
+    {
+      "split": 18,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.4895676911583825,
+      "macro_f1": 0.4025847431667206,
+      "ordinal_mae": 0.684971098265896
+    },
+    {
+      "split": 18,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.5039174512858723,
+      "macro_f1": 0.42114605619520784,
+      "ordinal_mae": 0.6676300578034682
+    },
+    {
+      "split": 18,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.4876010578012845,
+      "macro_f1": 0.40140201719352875,
+      "ordinal_mae": 0.6878612716763006
+    },
+    {
+      "split": 18,
+      "omitted_indicator": "LDL",
+      "qwk": 0.5105692290189238,
+      "macro_f1": 0.4250575193057877,
+      "ordinal_mae": 0.6560693641618497
+    },
+    {
+      "split": 18,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.4889945122499776,
+      "macro_f1": 0.4291423114146724,
+      "ordinal_mae": 0.6763005780346821
+    },
+    {
+      "split": 18,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.48692581105250066,
+      "macro_f1": 0.3941435617906206,
+      "ordinal_mae": 0.684971098265896
+    },
+    {
+      "split": 18,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.4986803976300398,
+      "macro_f1": 0.4113155082000067,
+      "ordinal_mae": 0.6734104046242775
+    },
+    {
+      "split": 18,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.47663516323481936,
+      "macro_f1": 0.38743922003098863,
+      "ordinal_mae": 0.6965317919075145
+    },
+    {
+      "split": 19,
+      "omitted_indicator": "none",
+      "qwk": 0.4912079747384064,
+      "macro_f1": 0.404338559042609,
+      "ordinal_mae": 0.6589595375722543
+    },
+    {
+      "split": 19,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.4912079747384064,
+      "macro_f1": 0.404338559042609,
+      "ordinal_mae": 0.6589595375722543
+    },
+    {
+      "split": 19,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.4912079747384064,
+      "macro_f1": 0.404338559042609,
+      "ordinal_mae": 0.6589595375722543
+    },
+    {
+      "split": 19,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.4865116206979393,
+      "macro_f1": 0.38212878448216475,
+      "ordinal_mae": 0.6676300578034682
+    },
+    {
+      "split": 19,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.4905432875505299,
+      "macro_f1": 0.39827317975207754,
+      "ordinal_mae": 0.661849710982659
+    },
+    {
+      "split": 19,
+      "omitted_indicator": "LDL",
+      "qwk": 0.5005480678677845,
+      "macro_f1": 0.39487907699364955,
+      "ordinal_mae": 0.653179190751445
+    },
+    {
+      "split": 19,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.4879650058810415,
+      "macro_f1": 0.40536795434534817,
+      "ordinal_mae": 0.661849710982659
+    },
+    {
+      "split": 19,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.4899276022290485,
+      "macro_f1": 0.40635017764951364,
+      "ordinal_mae": 0.6589595375722543
+    },
+    {
+      "split": 19,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.49127047665968726,
+      "macro_f1": 0.39423102806370186,
+      "ordinal_mae": 0.6647398843930635
+    },
+    {
+      "split": 19,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.4837662086017004,
+      "macro_f1": 0.3867092153936897,
+      "ordinal_mae": 0.661849710982659
+    },
+    {
+      "split": 20,
+      "omitted_indicator": "none",
+      "qwk": 0.5348104669565619,
+      "macro_f1": 0.4416855041592512,
+      "ordinal_mae": 0.6127167630057804
+    },
+    {
+      "split": 20,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.5348104669565619,
+      "macro_f1": 0.4416855041592512,
+      "ordinal_mae": 0.6127167630057804
+    },
+    {
+      "split": 20,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.5348104669565619,
+      "macro_f1": 0.4416855041592512,
+      "ordinal_mae": 0.6127167630057804
+    },
+    {
+      "split": 20,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.5348390566182684,
+      "macro_f1": 0.4415687276575141,
+      "ordinal_mae": 0.6127167630057804
+    },
+    {
+      "split": 20,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.5336638264910922,
+      "macro_f1": 0.45092208323011923,
+      "ordinal_mae": 0.6069364161849711
+    },
+    {
+      "split": 20,
+      "omitted_indicator": "LDL",
+      "qwk": 0.5229387478432339,
+      "macro_f1": 0.4309075391885918,
+      "ordinal_mae": 0.6242774566473989
+    },
+    {
+      "split": 20,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.5359668373567423,
+      "macro_f1": 0.45295908431532306,
+      "ordinal_mae": 0.6184971098265896
+    },
+    {
+      "split": 20,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.5235630366193271,
+      "macro_f1": 0.4462459172582781,
+      "ordinal_mae": 0.615606936416185
+    },
+    {
+      "split": 20,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.532614976184899,
+      "macro_f1": 0.4599974983394276,
+      "ordinal_mae": 0.6011560693641619
+    },
+    {
+      "split": 20,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.5434500851043895,
+      "macro_f1": 0.43306473407104634,
+      "ordinal_mae": 0.6011560693641619
+    },
+    {
+      "split": 21,
+      "omitted_indicator": "none",
+      "qwk": 0.5059920106524634,
+      "macro_f1": 0.422450101938193,
+      "ordinal_mae": 0.6368876080691642
+    },
+    {
+      "split": 21,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.5059920106524634,
+      "macro_f1": 0.422450101938193,
+      "ordinal_mae": 0.6368876080691642
+    },
+    {
+      "split": 21,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.5059920106524634,
+      "macro_f1": 0.422450101938193,
+      "ordinal_mae": 0.6368876080691642
+    },
+    {
+      "split": 21,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.5193075898801598,
+      "macro_f1": 0.4363253096110239,
+      "ordinal_mae": 0.6195965417867435
+    },
+    {
+      "split": 21,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.5059920106524635,
+      "macro_f1": 0.4226725469634441,
+      "ordinal_mae": 0.6368876080691642
+    },
+    {
+      "split": 21,
+      "omitted_indicator": "LDL",
+      "qwk": 0.5092838196286472,
+      "macro_f1": 0.43197487545585517,
+      "ordinal_mae": 0.6340057636887608
+    },
+    {
+      "split": 21,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.5246338215712383,
+      "macro_f1": 0.4387158522245618,
+      "ordinal_mae": 0.6195965417867435
+    },
+    {
+      "split": 21,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.5033112582781458,
+      "macro_f1": 0.4234830271486146,
+      "ordinal_mae": 0.6368876080691642
+    },
+    {
+      "split": 21,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.5046480743691899,
+      "macro_f1": 0.43220094779105517,
+      "ordinal_mae": 0.6368876080691642
+    },
+    {
+      "split": 21,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.48517520215633425,
+      "macro_f1": 0.39391300851870265,
+      "ordinal_mae": 0.6570605187319885
+    },
+    {
+      "split": 22,
+      "omitted_indicator": "none",
+      "qwk": 0.5112582781456954,
+      "macro_f1": 0.45296806983230764,
+      "ordinal_mae": 0.6445086705202312
+    },
+    {
+      "split": 22,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.5112582781456954,
+      "macro_f1": 0.45296806983230764,
+      "ordinal_mae": 0.6445086705202312
+    },
+    {
+      "split": 22,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.5112582781456954,
+      "macro_f1": 0.45296806983230764,
+      "ordinal_mae": 0.6445086705202312
+    },
+    {
+      "split": 22,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.506631299734748,
+      "macro_f1": 0.4536077183910001,
+      "ordinal_mae": 0.6473988439306358
+    },
+    {
+      "split": 22,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.506631299734748,
+      "macro_f1": 0.4536077183910001,
+      "ordinal_mae": 0.6473988439306358
+    },
+    {
+      "split": 22,
+      "omitted_indicator": "LDL",
+      "qwk": 0.50199203187251,
+      "macro_f1": 0.4448069483770232,
+      "ordinal_mae": 0.6502890173410405
+    },
+    {
+      "split": 22,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.5053763440860215,
+      "macro_f1": 0.4475300720360009,
+      "ordinal_mae": 0.6473988439306358
+    },
+    {
+      "split": 22,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.49336870026525204,
+      "macro_f1": 0.4529962016593032,
+      "ordinal_mae": 0.6589595375722543
+    },
+    {
+      "split": 22,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.492676431424767,
+      "macro_f1": 0.45149909614195327,
+      "ordinal_mae": 0.6502890173410405
+    },
+    {
+      "split": 22,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.48177083333333337,
+      "macro_f1": 0.4149893869361304,
+      "ordinal_mae": 0.6763005780346821
+    },
+    {
+      "split": 23,
+      "omitted_indicator": "none",
+      "qwk": 0.43176829923411053,
+      "macro_f1": 0.3868108783377214,
+      "ordinal_mae": 0.7052023121387283
+    },
+    {
+      "split": 23,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.43176829923411053,
+      "macro_f1": 0.3868108783377214,
+      "ordinal_mae": 0.7052023121387283
+    },
+    {
+      "split": 23,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.43176829923411053,
+      "macro_f1": 0.3868108783377214,
+      "ordinal_mae": 0.7052023121387283
+    },
+    {
+      "split": 23,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.4110808007069582,
+      "macro_f1": 0.3709248093424858,
+      "ordinal_mae": 0.7254335260115607
+    },
+    {
+      "split": 23,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.45819841817506235,
+      "macro_f1": 0.3968829135012662,
+      "ordinal_mae": 0.6907514450867052
+    },
+    {
+      "split": 23,
+      "omitted_indicator": "LDL",
+      "qwk": 0.4153150511581969,
+      "macro_f1": 0.37071228982993687,
+      "ordinal_mae": 0.7167630057803468
+    },
+    {
+      "split": 23,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.45389995031910424,
+      "macro_f1": 0.39646280982269666,
+      "ordinal_mae": 0.684971098265896
+    },
+    {
+      "split": 23,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.41990891049962376,
+      "macro_f1": 0.3762435633722665,
+      "ordinal_mae": 0.7254335260115607
+    },
+    {
+      "split": 23,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.43467983035528057,
+      "macro_f1": 0.3738543912228123,
+      "ordinal_mae": 0.7023121387283237
+    },
+    {
+      "split": 23,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.4171699165220396,
+      "macro_f1": 0.38568222786300266,
+      "ordinal_mae": 0.7023121387283237
+    },
+    {
+      "split": 24,
+      "omitted_indicator": "none",
+      "qwk": 0.5173725589652549,
+      "macro_f1": 0.4141151321203802,
+      "ordinal_mae": 0.6445086705202312
+    },
+    {
+      "split": 24,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.5233939729738049,
+      "macro_f1": 0.41438762001335944,
+      "ordinal_mae": 0.6416184971098265
+    },
+    {
+      "split": 24,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.5233939729738049,
+      "macro_f1": 0.41438762001335944,
+      "ordinal_mae": 0.6416184971098265
+    },
+    {
+      "split": 24,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.5294167507879142,
+      "macro_f1": 0.4220135845895311,
+      "ordinal_mae": 0.6329479768786127
+    },
+    {
+      "split": 24,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.515930802601383,
+      "macro_f1": 0.4271631724445466,
+      "ordinal_mae": 0.6502890173410405
+    },
+    {
+      "split": 24,
+      "omitted_indicator": "LDL",
+      "qwk": 0.5260128063046423,
+      "macro_f1": 0.4220212251673751,
+      "ordinal_mae": 0.6358381502890174
+    },
+    {
+      "split": 24,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.5040403036534742,
+      "macro_f1": 0.39487091765572774,
+      "ordinal_mae": 0.6560693641618497
+    },
+    {
+      "split": 24,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.5080568720379147,
+      "macro_f1": 0.4083918042518624,
+      "ordinal_mae": 0.6560693641618497
+    },
+    {
+      "split": 24,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.5160301365033378,
+      "macro_f1": 0.418398202854598,
+      "ordinal_mae": 0.6445086705202312
+    },
+    {
+      "split": 24,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.4852583175547741,
+      "macro_f1": 0.38323202531287964,
+      "ordinal_mae": 0.6734104046242775
+    },
+    {
+      "split": 25,
+      "omitted_indicator": "none",
+      "qwk": 0.4959362061033584,
+      "macro_f1": 0.4814644137224782,
+      "ordinal_mae": 0.630057803468208
+    },
+    {
+      "split": 25,
+      "omitted_indicator": "Last_known_well",
+      "qwk": 0.4959362061033584,
+      "macro_f1": 0.4814644137224782,
+      "ordinal_mae": 0.630057803468208
+    },
+    {
+      "split": 25,
+      "omitted_indicator": "tPA_eligibility",
+      "qwk": 0.4959362061033584,
+      "macro_f1": 0.4814644137224782,
+      "ordinal_mae": 0.630057803468208
+    },
+    {
+      "split": 25,
+      "omitted_indicator": "Systolic",
+      "qwk": 0.49059902462963534,
+      "macro_f1": 0.4789048943402505,
+      "ordinal_mae": 0.6358381502890174
+    },
+    {
+      "split": 25,
+      "omitted_indicator": "Glucose",
+      "qwk": 0.4952946851765355,
+      "macro_f1": 0.4753874171456077,
+      "ordinal_mae": 0.6329479768786127
+    },
+    {
+      "split": 25,
+      "omitted_indicator": "LDL",
+      "qwk": 0.5126087190155604,
+      "macro_f1": 0.4653869718340031,
+      "ordinal_mae": 0.6213872832369942
+    },
+    {
+      "split": 25,
+      "omitted_indicator": "HbA1c",
+      "qwk": 0.4937966601557976,
+      "macro_f1": 0.4699928874266114,
+      "ordinal_mae": 0.6329479768786127
+    },
+    {
+      "split": 25,
+      "omitted_indicator": "Troponin",
+      "qwk": 0.4952637664734396,
+      "macro_f1": 0.47552391791670573,
+      "ordinal_mae": 0.6329479768786127
+    },
+    {
+      "split": 25,
+      "omitted_indicator": "Smoking",
+      "qwk": 0.48918638984649165,
+      "macro_f1": 0.4634774716238638,
+      "ordinal_mae": 0.6358381502890174
+    },
+    {
+      "split": 25,
+      "omitted_indicator": "NIHSS",
+      "qwk": 0.5072057615380481,
+      "macro_f1": 0.472146551313218,
+      "ordinal_mae": 0.6213872832369942
+    }
+  ],
+  "summary": [
+    {
+      "omitted_indicator": "NIHSS",
+      "mean_qwk_after_omission": 0.4781,
+      "mean_qwk_loss_from_omission": 0.0081,
+      "min_fold_loss": -0.0209,
+      "max_fold_loss": 0.0395
+    },
+    {
+      "omitted_indicator": "Smoking",
+      "mean_qwk_after_omission": 0.4818,
+      "mean_qwk_loss_from_omission": 0.0044,
+      "min_fold_loss": -0.0094,
+      "max_fold_loss": 0.0336
+    },
+    {
+      "omitted_indicator": "Troponin",
+      "mean_qwk_after_omission": 0.4845,
+      "mean_qwk_loss_from_omission": 0.0017,
+      "min_fold_loss": -0.0231,
+      "max_fold_loss": 0.0216
+    },
+    {
+      "omitted_indicator": "LDL",
+      "mean_qwk_after_omission": 0.4845,
+      "mean_qwk_loss_from_omission": 0.0016,
+      "min_fold_loss": -0.0231,
+      "max_fold_loss": 0.0452
+    },
+    {
+      "omitted_indicator": "Systolic",
+      "mean_qwk_after_omission": 0.485,
+      "mean_qwk_loss_from_omission": 0.0012,
+      "min_fold_loss": -0.0143,
+      "max_fold_loss": 0.0207
+    },
+    {
+      "omitted_indicator": "Last_known_well",
+      "mean_qwk_after_omission": 0.4858,
+      "mean_qwk_loss_from_omission": 0.0004,
+      "min_fold_loss": -0.006,
+      "max_fold_loss": 0.0164
+    },
+    {
+      "omitted_indicator": "tPA_eligibility",
+      "mean_qwk_after_omission": 0.4858,
+      "mean_qwk_loss_from_omission": 0.0004,
+      "min_fold_loss": -0.006,
+      "max_fold_loss": 0.0164
+    },
+    {
+      "omitted_indicator": "Glucose",
+      "mean_qwk_after_omission": 0.4874,
+      "mean_qwk_loss_from_omission": -0.0012,
+      "min_fold_loss": -0.0264,
+      "max_fold_loss": 0.0096
+    },
+    {
+      "omitted_indicator": "HbA1c",
+      "mean_qwk_after_omission": 0.4895,
+      "mean_qwk_loss_from_omission": -0.0033,
+      "min_fold_loss": -0.0379,
+      "max_fold_loss": 0.0145
+    }
+  ],
+  "warning": "Exploratory leave-one-indicator-out ranking; no multiplicity-adjusted inference."
+}

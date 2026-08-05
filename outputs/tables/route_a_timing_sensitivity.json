@@ -1,0 +1,718 @@
+{
+  "n": 1731,
+  "outer_splits": 25,
+  "inner_splits": 3,
+  "C_grid": [
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0
+  ],
+  "definition": {
+    "T0_pre_treatment": "Excludes actual tPA administration.",
+    "T1_post_acute_treatment": "Adds actual tPA administration; still excludes post-treatment bleeding and final ICD10 diagnosis."
+  },
+  "fold_metrics": [
+    {
+      "split": 1,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.44385026737967914
+    },
+    {
+      "split": 1,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.49734042553191493
+    },
+    {
+      "split": 1,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.46071904127829566
+    },
+    {
+      "split": 1,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.5185185185185186
+    },
+    {
+      "split": 2,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4243243243243243
+    },
+    {
+      "split": 2,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.45442536327608984
+    },
+    {
+      "split": 2,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.43110504774897684
+    },
+    {
+      "split": 2,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.45066666666666666
+    },
+    {
+      "split": 3,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.48576345431789736
+    },
+    {
+      "split": 3,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5102849594263068
+    },
+    {
+      "split": 3,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.46637712012555654
+    },
+    {
+      "split": 3,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.49665010065425264
+    },
+    {
+      "split": 4,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.5115538099970032
+    },
+    {
+      "split": 4,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.5613840403806882
+    },
+    {
+      "split": 4,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.49112870419626375
+    },
+    {
+      "split": 4,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5606027953943722
+    },
+    {
+      "split": 5,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4634902734705385
+    },
+    {
+      "split": 5,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.4552888499611142
+    },
+    {
+      "split": 5,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4630797831379656
+    },
+    {
+      "split": 5,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.4643395183696336
+    },
+    {
+      "split": 6,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.4380952380952381
+    },
+    {
+      "split": 6,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.45646437994722955
+    },
+    {
+      "split": 6,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4549125168236877
+    },
+    {
+      "split": 6,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.3,
+      "qwk": 0.46194225721784776
+    },
+    {
+      "split": 7,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.44121532364597094
+    },
+    {
+      "split": 7,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.4421052631578948
+    },
+    {
+      "split": 7,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.43236074270557034
+    },
+    {
+      "split": 7,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.4405874499332443
+    },
+    {
+      "split": 8,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.4274782246368102
+    },
+    {
+      "split": 8,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.1,
+      "qwk": 0.4505339480632068
+    },
+    {
+      "split": 8,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.42721116387859437
+    },
+    {
+      "split": 8,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.43754044285917204
+    },
+    {
+      "split": 9,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.47645691199451157
+    },
+    {
+      "split": 9,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5001964545727691
+    },
+    {
+      "split": 9,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.48893344762138
+    },
+    {
+      "split": 9,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.49957145918148704
+    },
+    {
+      "split": 10,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.45652156710689784
+    },
+    {
+      "split": 10,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.49206032004673106
+    },
+    {
+      "split": 10,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.4717244644336608
+    },
+    {
+      "split": 10,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.4973481529308674
+    },
+    {
+      "split": 11,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.41722745625841184
+    },
+    {
+      "split": 11,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.1,
+      "qwk": 0.4131326949384405
+    },
+    {
+      "split": 11,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4032042723631508
+    },
+    {
+      "split": 11,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.3,
+      "qwk": 0.4310575635876841
+    },
+    {
+      "split": 12,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.407202216066482
+    },
+    {
+      "split": 12,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.3,
+      "qwk": 0.4821917808219178
+    },
+    {
+      "split": 12,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4238227146814404
+    },
+    {
+      "split": 12,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.4662068965517241
+    },
+    {
+      "split": 13,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.5307353318358813
+    },
+    {
+      "split": 13,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.532282454291344
+    },
+    {
+      "split": 13,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.5473447902152037
+    },
+    {
+      "split": 13,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5204600447180618
+    },
+    {
+      "split": 14,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.4946028252834195
+    },
+    {
+      "split": 14,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.3,
+      "qwk": 0.5235018199557206
+    },
+    {
+      "split": 14,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.5092745624082344
+    },
+    {
+      "split": 14,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.3,
+      "qwk": 0.54240370309142
+    },
+    {
+      "split": 15,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4273562539292991
+    },
+    {
+      "split": 15,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.4594897928231261
+    },
+    {
+      "split": 15,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.43767775721186397
+    },
+    {
+      "split": 15,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.454579738128281
+    },
+    {
+      "split": 16,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4783783783783784
+    },
+    {
+      "split": 16,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.3,
+      "qwk": 0.49154746423927176
+    },
+    {
+      "split": 16,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.49056603773584917
+    },
+    {
+      "split": 16,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.1,
+      "qwk": 0.4730617608409986
+    },
+    {
+      "split": 17,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.4386206896551724
+    },
+    {
+      "split": 17,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.1,
+      "qwk": 0.41540577716643745
+    },
+    {
+      "split": 17,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.4328767123287671
+    },
+    {
+      "split": 17,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.3,
+      "qwk": 0.45179063360881544
+    },
+    {
+      "split": 18,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.4768754132707267
+    },
+    {
+      "split": 18,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.49021533811862494
+    },
+    {
+      "split": 18,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4708210879865651
+    },
+    {
+      "split": 18,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.4849712118235534
+    },
+    {
+      "split": 19,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4563616762621281
+    },
+    {
+      "split": 19,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.49122372535058667
+    },
+    {
+      "split": 19,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.46919801222650726
+    },
+    {
+      "split": 19,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.49656368026747577
+    },
+    {
+      "split": 20,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.4769463340891912
+    },
+    {
+      "split": 20,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5342969756338365
+    },
+    {
+      "split": 20,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.47359358414907415
+    },
+    {
+      "split": 20,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5430702933135629
+    },
+    {
+      "split": 21,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 0.1,
+      "qwk": 0.48118279569892475
+    },
+    {
+      "split": 21,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.5198938992042441
+    },
+    {
+      "split": 21,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.521505376344086
+    },
+    {
+      "split": 21,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5333333333333333
+    },
+    {
+      "split": 22,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4789115646258504
+    },
+    {
+      "split": 22,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.513157894736842
+    },
+    {
+      "split": 22,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.4652406417112299
+    },
+    {
+      "split": 22,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.5039370078740157
+    },
+    {
+      "split": 23,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.45493641193109957
+    },
+    {
+      "split": 23,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.4500651771216868
+    },
+    {
+      "split": 23,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4490573932448454
+    },
+    {
+      "split": 23,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.4444547866151627
+    },
+    {
+      "split": 24,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4585352282475136
+    },
+    {
+      "split": 24,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5134645760295874
+    },
+    {
+      "split": 24,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.4667184268989214
+    },
+    {
+      "split": 24,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5218878353411814
+    },
+    {
+      "split": 25,
+      "time_window": "T0_pre_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.46301928201912523
+    },
+    {
+      "split": 25,
+      "time_window": "T0_pre_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.4992706750265382
+    },
+    {
+      "split": 25,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.4617929942608351
+    },
+    {
+      "split": 25,
+      "time_window": "T1_post_acute_treatment",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5038342382135517
+    }
+  ]
+}

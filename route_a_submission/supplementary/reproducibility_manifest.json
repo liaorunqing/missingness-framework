@@ -1,0 +1,36 @@
+{
+  "public_input": "Complete Stroke Data Repository V 3.0, Harvard Dataverse DOI 10.7910/DVN/OYNYB4",
+  "analysis_scripts": [
+    "experiments/route_a_audit.py",
+    "experiments/route_a_nested_multinomial.py",
+    "experiments/route_a_timing_sensitivity.py",
+    "experiments/route_a_indicator_ablation.py",
+    "experiments/route_a_nested_ordinal.py",
+    "experiments/route_a_icd_sensitivity.py"
+  ],
+  "machine_readable_outputs": [
+    "route_a_data_audit.json",
+    "route_a_icd_sensitivity.json",
+    "route_a_indicator_ablation.json",
+    "route_a_nested_multinomial.json",
+    "route_a_nested_native_tree_seed20260801.json",
+    "route_a_nested_native_tree_seed20260901.json",
+    "route_a_nested_ordinal_seed20260801.json",
+    "route_a_nested_ordinal_seed20260901.json",
+    "route_a_nested_ordinal_seed20261001.json",
+    "route_a_primary_results.json",
+    "route_a_primary_results_five_class.json",
+    "route_a_primary_results_five_class_no_native.json",
+    "route_a_primary_results_single_encounter.json",
+    "route_a_timing_sensitivity.json"
+  ],
+  "submission_outputs": [
+    "main.tex",
+    "main.pdf",
+    "supplementary/Supplementary_Information.md",
+    "supplementary/tables/Table_S1_variable_dictionary.csv",
+    "supplementary/tables/Table_S2_paired_outer_fold_QWK.csv",
+    "supplementary/tables/Table_S3_sensitivity_summary.csv",
+    "supplementary/tables/Table_S4_exploratory_ablation.csv"
+  ]
+}

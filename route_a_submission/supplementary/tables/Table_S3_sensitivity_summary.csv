@@ -1,0 +1,10 @@
+analysis,n,base_mean_QWK,flags_mean_QWK,difference,source_output
+T0_pre_treatment,1731,0.4604,0.4860,0.0256,route_a_timing_sensitivity.json
+T1_post_acute_treatment,1731,0.4644,0.4880,0.0236,route_a_timing_sensitivity.json
+Five-level endpoint; multinomial logistic,1731,0.4709,0.4917,0.0208,route_a_primary_results_five_class_no_native.json
+One-record subset; multinomial logistic,1526,0.4727,0.4972,0.0245,route_a_primary_results_single_encounter.json
+One-record subset; cumulative logit,1526,0.5153,0.5301,0.0148,route_a_primary_results_single_encounter.json
+Nested cumulative logit; seed 20260801,1731,0.5073,0.5286,0.0213,route_a_nested_ordinal_seed20260801.json
+Nested cumulative logit; seed 20260901,1731,0.5194,0.5273,0.0079,route_a_nested_ordinal_seed20260901.json
+Nested cumulative logit; seed 20261001,1731,0.5024,0.5264,0.0240,route_a_nested_ordinal_seed20261001.json
+Primary ICD10 included (exploratory leakage sensitivity),1731,0.5415,0.5574,0.0159,route_a_icd_sensitivity.json

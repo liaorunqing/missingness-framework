@@ -1,0 +1,10 @@
+omitted_indicator,mean_QWK_after_omission,mean_QWK_loss,minimum_fold_loss,maximum_fold_loss
+NIHSS,0.4781,0.0081,-0.0209,0.0395
+Smoking,0.4818,0.0044,-0.0094,0.0336
+Troponin,0.4845,0.0017,-0.0231,0.0216
+LDL,0.4845,0.0016,-0.0231,0.0452
+Systolic,0.4850,0.0012,-0.0143,0.0207
+Last_known_well,0.4858,0.0004,-0.0060,0.0164
+tPA_eligibility,0.4858,0.0004,-0.0060,0.0164
+Glucose,0.4874,-0.0012,-0.0264,0.0096
+HbA1c,0.4895,-0.0033,-0.0379,0.0145

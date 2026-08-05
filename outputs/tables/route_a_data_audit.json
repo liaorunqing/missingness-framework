@@ -1,0 +1,214 @@
+{
+  "n_encounters": 1731,
+  "outcome_counts": {
+    "Home": 778,
+    "Specialized Care": 502,
+    "Home with Help": 317,
+    "Expired": 126,
+    "Hospice": 8
+  },
+  "single_encounter_records": 1526,
+  "multi_encounter_records": 205,
+  "group_a_encoding": {
+    "Aspirin": {
+      "non_missing_values": [
+        "x"
+      ],
+      "n_present": 664,
+      "n_blank": 1067,
+      "identifiability_note": "Only present ('x') and blank occur; a blank indicator is the complement of presence."
+    },
+    "HTN_meds": {
+      "non_missing_values": [
+        "x"
+      ],
+      "n_present": 1213,
+      "n_blank": 518,
+      "identifiability_note": "Only present ('x') and blank occur; a blank indicator is the complement of presence."
+    },
+    "Hyperlipidemia": {
+      "non_missing_values": [
+        "x"
+      ],
+      "n_present": 874,
+      "n_blank": 857,
+      "identifiability_note": "Only present ('x') and blank occur; a blank indicator is the complement of presence."
+    },
+    "Diabetes": {
+      "non_missing_values": [
+        "x"
+      ],
+      "n_present": 1027,
+      "n_blank": 704,
+      "identifiability_note": "Only present ('x') and blank occur; a blank indicator is the complement of presence."
+    },
+    "Depression": {
+      "non_missing_values": [
+        "x"
+      ],
+      "n_present": 392,
+      "n_blank": 1339,
+      "identifiability_note": "Only present ('x') and blank occur; a blank indicator is the complement of presence."
+    },
+    "Anticoagulant": {
+      "non_missing_values": [
+        "x"
+      ],
+      "n_present": 487,
+      "n_blank": 1244,
+      "identifiability_note": "Only present ('x') and blank occur; a blank indicator is the complement of presence."
+    }
+  },
+  "explicit_unavailability": {
+    "NIHSS": {
+      "n_unavailable": 82,
+      "percent_unavailable": 4.737,
+      "outcome_distribution_when_unavailable": {
+        "Expired": 0.1829,
+        "Home": 0.4024,
+        "Home with Help": 0.0854,
+        "Hospice": 0.0244,
+        "Specialized Care": 0.3049
+      },
+      "unadjusted_chi2": 26.6045,
+      "unadjusted_p_value": 2.3895358108332024e-05,
+      "cramers_v": 0.124,
+      "interpretation": "Descriptive association only; it does not establish incremental predictive value or causality."
+    },
+    "Systolic": {
+      "n_unavailable": 3,
+      "percent_unavailable": 0.173,
+      "outcome_distribution_when_unavailable": {
+        "Expired": 0.3333,
+        "Home": 0.0,
+        "Home with Help": 0.0,
+        "Hospice": 0.0,
+        "Specialized Care": 0.6667
+      },
+      "unadjusted_chi2": 6.1877,
+      "unadjusted_p_value": 0.185562485135905,
+      "cramers_v": 0.0598,
+      "interpretation": "Descriptive association only; it does not establish incremental predictive value or causality."
+    },
+    "Glucose": {
+      "n_unavailable": 13,
+      "percent_unavailable": 0.751,
+      "outcome_distribution_when_unavailable": {
+        "Expired": 0.3077,
+        "Home": 0.3077,
+        "Home with Help": 0.1538,
+        "Hospice": 0.0,
+        "Specialized Care": 0.2308
+      },
+      "unadjusted_chi2": 10.7953,
+      "unadjusted_p_value": 0.02896378010522037,
+      "cramers_v": 0.079,
+      "interpretation": "Descriptive association only; it does not establish incremental predictive value or causality."
+    },
+    "LDL": {
+      "n_unavailable": 167,
+      "percent_unavailable": 9.648,
+      "outcome_distribution_when_unavailable": {
+        "Expired": 0.1257,
+        "Home": 0.5569,
+        "Home with Help": 0.1437,
+        "Hospice": 0.012,
+        "Specialized Care": 0.1617
+      },
+      "unadjusted_chi2": 26.0954,
+      "unadjusted_p_value": 3.027307855788928e-05,
+      "cramers_v": 0.1228,
+      "interpretation": "Descriptive association only; it does not establish incremental predictive value or causality."
+    },
+    "HbA1c": {
+      "n_unavailable": 742,
+      "percent_unavailable": 42.865,
+      "outcome_distribution_when_unavailable": {
+        "Expired": 0.1092,
+        "Home": 0.473,
+        "Home with Help": 0.1536,
+        "Hospice": 0.004,
+        "Specialized Care": 0.2601
+      },
+      "unadjusted_chi2": 35.4795,
+      "unadjusted_p_value": 3.7024500304318015e-07,
+      "cramers_v": 0.1432,
+      "interpretation": "Descriptive association only; it does not establish incremental predictive value or causality."
+    },
+    "Troponin": {
+      "n_unavailable": 152,
+      "percent_unavailable": 8.781,
+      "outcome_distribution_when_unavailable": {
+        "Expired": 0.0855,
+        "Home": 0.5,
+        "Home with Help": 0.1645,
+        "Hospice": 0.0,
+        "Specialized Care": 0.25
+      },
+      "unadjusted_chi2": 3.3251,
+      "unadjusted_p_value": 0.5049669418989647,
+      "cramers_v": 0.0438,
+      "interpretation": "Descriptive association only; it does not establish incremental predictive value or causality."
+    },
+    "Smoking": {
+      "n_unavailable": 35,
+      "percent_unavailable": 2.022,
+      "outcome_distribution_when_unavailable": {
+        "Expired": 0.3143,
+        "Home": 0.2,
+        "Home with Help": 0.0857,
+        "Hospice": 0.0,
+        "Specialized Care": 0.4
+      },
+      "unadjusted_chi2": 37.0732,
+      "unadjusted_p_value": 1.7398460444279537e-07,
+      "cramers_v": 0.1463,
+      "interpretation": "Descriptive association only; it does not establish incremental predictive value or causality."
+    },
+    "Last_known_well": {
+      "n_unavailable": 7,
+      "percent_unavailable": 0.404,
+      "outcome_distribution_when_unavailable": {
+        "Expired": 0.2857,
+        "Home": 0.0,
+        "Home with Help": 0.1429,
+        "Hospice": 0.0,
+        "Specialized Care": 0.5714
+      },
+      "unadjusted_chi2": 9.5507,
+      "unadjusted_p_value": 0.04871664892652898,
+      "cramers_v": 0.0743,
+      "interpretation": "Descriptive association only; it does not establish incremental predictive value or causality."
+    },
+    "tPA_eligibility": {
+      "n_unavailable": 7,
+      "percent_unavailable": 0.404,
+      "outcome_distribution_when_unavailable": {
+        "Expired": 0.2857,
+        "Home": 0.0,
+        "Home with Help": 0.1429,
+        "Hospice": 0.0,
+        "Specialized Care": 0.5714
+      },
+      "unadjusted_chi2": 9.5507,
+      "unadjusted_p_value": 0.04871664892652898,
+      "cramers_v": 0.0743,
+      "interpretation": "Descriptive association only; it does not establish incremental predictive value or causality."
+    },
+    "BP_category": {
+      "n_unavailable": 2,
+      "percent_unavailable": 0.116,
+      "outcome_distribution_when_unavailable": {
+        "Expired": 0.5,
+        "Home": 0.0,
+        "Home with Help": 0.0,
+        "Hospice": 0.0,
+        "Specialized Care": 0.5
+      },
+      "unadjusted_chi2": 6.6008,
+      "unadjusted_p_value": 0.15855029433457307,
+      "cramers_v": 0.0618,
+      "interpretation": "Descriptive association only; it does not establish incremental predictive value or causality."
+    }
+  }
+}

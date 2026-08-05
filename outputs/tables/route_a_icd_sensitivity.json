@@ -1,0 +1,715 @@
+{
+  "n": 1731,
+  "outer_splits": 25,
+  "inner_splits": 3,
+  "C_grid": [
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0
+  ],
+  "warning": "Primary ICD10 is a billing field with unresolved availability time; this result must remain exploratory.",
+  "fold_metrics": [
+    {
+      "split": 1,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.44385026737967914
+    },
+    {
+      "split": 1,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.49734042553191493
+    },
+    {
+      "split": 1,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.48633879781420764
+    },
+    {
+      "split": 1,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.5151515151515151
+    },
+    {
+      "split": 2,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4243243243243243
+    },
+    {
+      "split": 2,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.45442536327608984
+    },
+    {
+      "split": 2,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.49251700680272104
+    },
+    {
+      "split": 2,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5428194993412385
+    },
+    {
+      "split": 3,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.48576345431789736
+    },
+    {
+      "split": 3,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5102849594263068
+    },
+    {
+      "split": 3,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.5938391239265737
+    },
+    {
+      "split": 3,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.5672918359778758
+    },
+    {
+      "split": 4,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.5115538099970032
+    },
+    {
+      "split": 4,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.5613840403806882
+    },
+    {
+      "split": 4,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.5685106650825746
+    },
+    {
+      "split": 4,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.5968989247644778
+    },
+    {
+      "split": 5,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4634902734705385
+    },
+    {
+      "split": 5,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.4552888499611142
+    },
+    {
+      "split": 5,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.5753398791540786
+    },
+    {
+      "split": 5,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5779901499127695
+    },
+    {
+      "split": 6,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.4380952380952381
+    },
+    {
+      "split": 6,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.45646437994722955
+    },
+    {
+      "split": 6,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.48913043478260865
+    },
+    {
+      "split": 6,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.1,
+      "qwk": 0.5079787234042553
+    },
+    {
+      "split": 7,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.44121532364597094
+    },
+    {
+      "split": 7,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.4421052631578948
+    },
+    {
+      "split": 7,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.5538057742782152
+    },
+    {
+      "split": 7,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5587467362924282
+    },
+    {
+      "split": 8,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.4274782246368102
+    },
+    {
+      "split": 8,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.1,
+      "qwk": 0.4505339480632068
+    },
+    {
+      "split": 8,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.5366358906304367
+    },
+    {
+      "split": 8,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.3,
+      "qwk": 0.5460483553872203
+    },
+    {
+      "split": 9,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.47645691199451157
+    },
+    {
+      "split": 9,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5001964545727691
+    },
+    {
+      "split": 9,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.5236638418943311
+    },
+    {
+      "split": 9,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5565659185572831
+    },
+    {
+      "split": 10,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.45652156710689784
+    },
+    {
+      "split": 10,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.49206032004673106
+    },
+    {
+      "split": 10,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.5721033398758517
+    },
+    {
+      "split": 10,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.3,
+      "qwk": 0.5795490954557887
+    },
+    {
+      "split": 11,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.41722745625841184
+    },
+    {
+      "split": 11,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.1,
+      "qwk": 0.4131326949384405
+    },
+    {
+      "split": 11,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.511318242343542
+    },
+    {
+      "split": 11,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.49591280653950953
+    },
+    {
+      "split": 12,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.407202216066482
+    },
+    {
+      "split": 12,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.3,
+      "qwk": 0.4821917808219178
+    },
+    {
+      "split": 12,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4986301369863013
+    },
+    {
+      "split": 12,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5142857142857143
+    },
+    {
+      "split": 13,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.5307353318358813
+    },
+    {
+      "split": 13,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.532282454291344
+    },
+    {
+      "split": 13,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.6371095858718285
+    },
+    {
+      "split": 13,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.3,
+      "qwk": 0.6232664756446992
+    },
+    {
+      "split": 14,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.4946028252834195
+    },
+    {
+      "split": 14,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.3,
+      "qwk": 0.5235018199557206
+    },
+    {
+      "split": 14,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.6002797774354782
+    },
+    {
+      "split": 14,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.3,
+      "qwk": 0.594935727465848
+    },
+    {
+      "split": 15,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4273562539292991
+    },
+    {
+      "split": 15,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.4594897928231261
+    },
+    {
+      "split": 15,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.5229079279738592
+    },
+    {
+      "split": 15,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.552636410931236
+    },
+    {
+      "split": 16,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4783783783783784
+    },
+    {
+      "split": 16,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.3,
+      "qwk": 0.49154746423927176
+    },
+    {
+      "split": 16,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.5483870967741935
+    },
+    {
+      "split": 16,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5435356200527705
+    },
+    {
+      "split": 17,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.4386206896551724
+    },
+    {
+      "split": 17,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.1,
+      "qwk": 0.41540577716643745
+    },
+    {
+      "split": 17,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 0.1,
+      "qwk": 0.478442280945758
+    },
+    {
+      "split": 17,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.1,
+      "qwk": 0.5366528354080221
+    },
+    {
+      "split": 18,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.4768754132707267
+    },
+    {
+      "split": 18,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.49021533811862494
+    },
+    {
+      "split": 18,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.5461825210548115
+    },
+    {
+      "split": 18,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5499546609980527
+    },
+    {
+      "split": 19,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4563616762621281
+    },
+    {
+      "split": 19,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.49122372535058667
+    },
+    {
+      "split": 19,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.5768284052798376
+    },
+    {
+      "split": 19,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.1,
+      "qwk": 0.6060923076923077
+    },
+    {
+      "split": 20,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 1.0,
+      "qwk": 0.4769463340891912
+    },
+    {
+      "split": 20,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5342969756338365
+    },
+    {
+      "split": 20,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.5554621646934512
+    },
+    {
+      "split": 20,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.6021052962093678
+    },
+    {
+      "split": 21,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 0.1,
+      "qwk": 0.48118279569892475
+    },
+    {
+      "split": 21,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.5198938992042441
+    },
+    {
+      "split": 21,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 0.1,
+      "qwk": 0.5641025641025641
+    },
+    {
+      "split": 21,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 0.1,
+      "qwk": 0.5978552278820375
+    },
+    {
+      "split": 22,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4789115646258504
+    },
+    {
+      "split": 22,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.513157894736842
+    },
+    {
+      "split": 22,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.5053475935828877
+    },
+    {
+      "split": 22,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.5501955671447196
+    },
+    {
+      "split": 23,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.45493641193109957
+    },
+    {
+      "split": 23,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.4500651771216868
+    },
+    {
+      "split": 23,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 0.3,
+      "qwk": 0.5681667018787608
+    },
+    {
+      "split": 23,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5589478920532271
+    },
+    {
+      "split": 24,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.4585352282475136
+    },
+    {
+      "split": 24,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5134645760295874
+    },
+    {
+      "split": 24,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.5137627465099532
+    },
+    {
+      "split": 24,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 1.0,
+      "qwk": 0.5220807475289753
+    },
+    {
+      "split": 25,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.46301928201912523
+    },
+    {
+      "split": 25,
+      "feature_set": "primary_no_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.4992706750265382
+    },
+    {
+      "split": 25,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "base_imputation",
+      "chosen_C": 3.0,
+      "qwk": 0.5186515254456632
+    },
+    {
+      "split": 25,
+      "feature_set": "exploratory_with_primary_ICD10",
+      "encoding": "imputation_plus_flags",
+      "chosen_C": 3.0,
+      "qwk": 0.5368303835856612
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "seed": 20260801,
+  "outer_splits": 5,
+  "inner_splits": 3,
+  "grid": [
+    {
+      "max_iter": 100,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 1.0
+    },
+    {
+      "max_iter": 200,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 7,
+      "l2_regularization": 1.0
+    },
+    {
+      "max_iter": 200,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15,
+      "l2_regularization": 3.0
+    }
+  ],
+  "fold_metrics": [
+    {
+      "seed": 20260801,
+      "split": 1,
+      "chosen_params": {
+        "max_iter": 100,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 7,
+        "l2_regularization": 1.0
+      },
+      "qwk": 0.5078947368421053
+    },
+    {
+      "seed": 20260801,
+      "split": 2,
+      "chosen_params": {
+        "max_iter": 100,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 7,
+        "l2_regularization": 1.0
+      },
+      "qwk": 0.5298013245033113
+    },
+    {
+      "seed": 20260801,
+      "split": 3,
+      "chosen_params": {
+        "max_iter": 100,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 7,
+        "l2_regularization": 1.0
+      },
+      "qwk": 0.5052179998174461
+    },
+    {
+      "seed": 20260801,
+      "split": 4,
+      "chosen_params": {
+        "max_iter": 100,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 7,
+        "l2_regularization": 1.0
+      },
+      "qwk": 0.5597149599740873
+    },
+    {
+      "seed": 20260801,
+      "split": 5,
+      "chosen_params": {
+        "max_iter": 200,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 7,
+        "l2_regularization": 1.0
+      },
+      "qwk": 0.5353674576858554
+    }
+  ],
+  "calibration": {
+    "multiclass_brier": 0.5628221821263105,
+    "ece_confidence": 0.029340473659665096
+  },
+  "note": "One repeated-CV batch; raw NaNs are passed directly to HistGradientBoostingClassifier."
+}

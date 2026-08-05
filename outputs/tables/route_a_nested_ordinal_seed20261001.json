@@ -1,0 +1,93 @@
+{
+  "seed": 20261001,
+  "outer_splits": 5,
+  "inner_splits": 3,
+  "alpha_grid": [
+    0.003,
+    0.01,
+    0.03
+  ],
+  "fold_metrics": [
+    {
+      "seed": 20261001,
+      "split": 1,
+      "encoding": "base_imputation",
+      "chosen_alpha": 0.003,
+      "qwk": 0.45412130637636083
+    },
+    {
+      "seed": 20261001,
+      "split": 1,
+      "encoding": "imputation_plus_flags",
+      "chosen_alpha": 0.003,
+      "qwk": 0.43939393939393945
+    },
+    {
+      "seed": 20261001,
+      "split": 2,
+      "encoding": "base_imputation",
+      "chosen_alpha": 0.003,
+      "qwk": 0.5141955835962145
+    },
+    {
+      "seed": 20261001,
+      "split": 2,
+      "encoding": "imputation_plus_flags",
+      "chosen_alpha": 0.003,
+      "qwk": 0.5364341085271318
+    },
+    {
+      "seed": 20261001,
+      "split": 3,
+      "encoding": "base_imputation",
+      "chosen_alpha": 0.003,
+      "qwk": 0.5072035058887976
+    },
+    {
+      "seed": 20261001,
+      "split": 3,
+      "encoding": "imputation_plus_flags",
+      "chosen_alpha": 0.003,
+      "qwk": 0.5587692641632299
+    },
+    {
+      "seed": 20261001,
+      "split": 4,
+      "encoding": "base_imputation",
+      "chosen_alpha": 0.003,
+      "qwk": 0.527378926551074
+    },
+    {
+      "seed": 20261001,
+      "split": 4,
+      "encoding": "imputation_plus_flags",
+      "chosen_alpha": 0.003,
+      "qwk": 0.5634856267459674
+    },
+    {
+      "seed": 20261001,
+      "split": 5,
+      "encoding": "base_imputation",
+      "chosen_alpha": 0.003,
+      "qwk": 0.5090998043052837
+    },
+    {
+      "seed": 20261001,
+      "split": 5,
+      "encoding": "imputation_plus_flags",
+      "chosen_alpha": 0.003,
+      "qwk": 0.5341322202773664
+    }
+  ],
+  "calibration": {
+    "base_imputation": {
+      "multiclass_brier": 0.584073178535462,
+      "ece_confidence": 0.019970005855067
+    },
+    "imputation_plus_flags": {
+      "multiclass_brier": 0.5839642101514181,
+      "ece_confidence": 0.03829250749134017
+    }
+  },
+  "note": "One repeated-CV batch; aggregate across seeds descriptively rather than treating folds as independent."
+}
