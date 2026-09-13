@@ -1,0 +1,23 @@
+variable_or_family,analysis_encoding,missingness_semantics,eligible_at_T0,primary_analysis_decision
+Age,numeric,no explicit unavailable sentinel reported,yes,candidate T0 demographic
+Sex,categorical,no explicit unavailable sentinel reported,yes,candidate T0 demographic
+Primary-care-provider status,categorical,source-coded category,yes,candidate T0 administrative
+Underserved status,categorical,source-coded category,yes,candidate T0 administrative
+Previous stroke,binary,source-coded category,yes,candidate T0 history
+Drug-panel status,categorical,source-coded category,yes,candidate T0 history
+Race,one-hot categorical,source-coded category,yes,candidate T0 demographic
+Insurance,one-hot categorical,source-coded category,yes,candidate T0 administrative
+County,one-hot categorical,source-coded category,yes,candidate T0 geographic
+Aspirin; HTN medications; hyperlipidemia; diabetes; depression; anticoagulant,binary presence,"x=present; blank=absence, not unknown",yes,no additional availability mask
+Last known well,ordered category,Unknown=unavailable,yes,availability mask included
+Thrombolysis eligibility,binary category,Unknown=unavailable,yes,availability mask included
+Systolic blood pressure,numeric,non-numeric sentinel=unavailable,yes,availability mask included
+Glucose,numeric,non-numeric sentinel=unavailable,yes,availability mask included
+LDL,numeric,non-numeric sentinel=unavailable,yes,availability mask included
+HbA1c,numeric,non-numeric sentinel=unavailable,yes,availability mask included
+Troponin,ordered category,not avail=unavailable,yes,availability mask included
+Smoking,ordered category,not avail=unavailable,yes,availability mask included
+Admission NIHSS,numeric,not avail=unavailable,yes,availability mask included
+Actual thrombolysis administration,binary,not used in T0,no at T0,T1 sensitivity only
+Primary ICD10 diagnosis,categorical,timing unresolved,no,exploratory leakage sensitivity only
+Visit-count summary; calendar days in hospital; follow-up; post-treatment bleeding,not modelled,future-facing or outcome-adjacent,no,excluded from primary analysis

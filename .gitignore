@@ -1,0 +1,14 @@
+StrokeDataRepositoryV3.xlsx
+*.xlsx
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db
+*.aux
+*.log
+*.out
+*.synctex.gz

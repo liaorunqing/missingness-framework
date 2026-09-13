@@ -29,6 +29,15 @@ from src.baselines import OrdinalL2
 DATA_FILE = Path("StrokeDataRepositoryV3.xlsx")
 OUT_FILE = Path("outputs/tables/route_a_primary_results.json")
 
+# Source-defined category vocabularies are fixed before resampling.  This keeps
+# the design matrix schema independent of which categories happen to occur in a
+# particular analysis or validation partition.
+NOMINAL_CATEGORIES = {
+    "Race": ["Asian", "Black", "Hispanic", "Indigenous", "Other", "White"],
+    "Insurance": ["A", "C", "M", "O"],
+    "County": ["Cayuga", "Cortland", "Cortland/Tompkins", "Madison", "Oneida", "Onondaga", "Oswego"],
+}
+
 
 def build_features(df: pd.DataFrame, include_tpa_administered: bool = False,
                    include_primary_diagnosis: bool = False) -> tuple[pd.DataFrame, list[str]]:
@@ -43,9 +52,14 @@ def build_features(df: pd.DataFrame, include_tpa_administered: bool = False,
     x["Previous_stroke"] = df.iloc[:, 27].astype(str).str.strip().str.lower().eq("yes").astype(float)
     x["Drug_panel_positive"] = df.iloc[:, 31].astype(str).str.strip().str.lower().eq("yes").astype(float)
 
-    # Nominal administrative/demographic fields are deterministically one-hot encoded.
+    # Nominal administrative/demographic fields are encoded against locked,
+    # source-defined vocabularies rather than categories discovered from the
+    # complete analysis sample.
     for column, prefix in [(df["Race"], "Race"), (df.iloc[:, 7], "Insurance"), (df["County"], "County")]:
-        dummies = pd.get_dummies(column.astype(str).str.strip(), prefix=prefix, dtype=float)
+        values = column.astype(str).str.strip()
+        categorical = pd.Categorical(values, categories=NOMINAL_CATEGORIES[prefix])
+        dummies = pd.get_dummies(categorical, prefix=prefix, dtype=float)
+        dummies.index = df.index
         x = pd.concat([x, dummies], axis=1)
 
     # Candidate early clinical fields. Sentinel strings become NaN and are imputed inside
